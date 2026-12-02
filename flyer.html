@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GG Technology Advisory — A4 Tri-Fold Flyer (Concept A)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0B1F3A;
+      --blue: #1C6DD0;
+      --light: #F5F7FA;
+      --border: #D9E1EC;
+      --text: #1E293B;
+      --muted: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #E2E8F0;
+      color: var(--text);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .sheet-label {
+      width: 297mm;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .sheet {
+      width: 297mm;
+      height: 210mm;
+      background: #FFFFFF;
+      display: grid;
+      grid-template-columns: 97mm 100mm 100mm;
+      box-shadow: 0 12px 32px rgba(11, 31, 58, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .panel {
+      padding: 8mm 7mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      border-right: 1px dashed #CBD5E1;
+    }
+
+    .panel:last-child {
+      border-right: none;
+    }
+
+    /* Outside Front Cover (Panel 1) */
+    .panel-cover {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 5px;
+      background: var(--blue);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-name {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #93C5FD;
+      font-weight: 600;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 8.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #93C5FD;
+      border-left: 2.5px solid var(--blue);
+      padding-left: 7px;
+      margin-bottom: 10px;
+    }
+
+    .cover-title {
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .cover-sub {
+      font-size: 10.5px;
+      line-height: 1.45;
+      color: #CBD5E1;
+    }
+
+    .cover-pill {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 9.5px;
+      font-weight: 600;
+      color: #E2E8F0;
+      line-height: 1.35;
+    }
+
+    /* Typography & Blocks */
+    .section-tag {
+      font-size: 8.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--blue);
+      margin-bottom: 4px;
+    }
+
+    .panel-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .body-copy {
+      font-size: 9.8px;
+      line-height: 1.48;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .bullet-list li {
+      font-size: 9.5px;
+      line-height: 1.38;
+      padding-left: 12px;
+      position: relative;
+      color: var(--text);
+    }
+
+    .bullet-list li::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--blue);
+      position: absolute;
+      left: 0;
+      top: 4.5px;
+    }
+
+    .service-item {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6.5px;
+      margin-bottom: 6.5px;
+    }
+
+    .service-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+      margin-bottom: 0;
+    }
+
+    .service-title {
+      font-size: 9.8px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+
+    .service-desc {
+      font-size: 9px;
+      line-height: 1.38;
+      color: var(--muted);
+    }
+
+    .health-card {
+      background: var(--light);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--blue);
+      border-radius: 6px;
+      padding: 9px;
+      margin-bottom: 9px;
+    }
+
+    .health-price {
+      display: inline-block;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 8.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+
+    .steps-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 9px;
+    }
+
+    .step-row {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      font-size: 9px;
+      line-height: 1.35;
+      margin-bottom: 5px;
+    }
+
+    .step-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-num {
+      font-weight: 800;
+      color: var(--blue);
+      min-width: 12px;
+    }
+
+    .panel-footer {
+      font-size: 8px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 6px;
+      line-height: 1.35;
+    }
+
+    .panel-cover .panel-footer {
+      color: #94A3B8;
+      border-top-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .qr-box {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--light);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px;
+      margin-top: 8px;
+    }
+
+    .qr-label-title {
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+
+    .qr-label-url {
+      font-size: 8.5px;
+      font-weight: 600;
+      color: var(--blue);
+      word-break: break-all;
+    }
+
+    .qr-label-sub {
+      font-size: 7.8px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        padding: 0;
+        gap: 0;
+      }
+      .sheet-label {
+        display: none;
+      }
+      .sheet {
+        box-shadow: none;
+        page-break-after: always;
+      }
+      .sheet:last-of-type {
+        page-break-after: auto;
+      }
+      .panel {
+        border-right: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SIDE A: OUTSIDE (Panel 5 Tuck Flap | Panel 6 Back Cover | Panel 1 Front Cover) -->
+  <div>
+    <div class="sheet-label">Side A — Outside (Left: Tuck Flap 97mm | Center: Back Cover 100mm | Right: Front Cover 100mm)</div>
+    <div class="sheet">
+
+      <!-- PANEL 5: TUCKED-IN INSIDE FLAP -->
+      <section class="panel">
+        <div>
+          <div class="section-tag">Why Independent Matters</div>
+          <h2 class="panel-title">Advice Without a Sales Pitch</h2>
+          <p class="body-copy">
+            Most "free" building assessments come from installers who make their margin selling hardware, proprietary software, or long-term maintenance contracts.
+          </p>
+          <p class="body-copy">
+            <strong>GG Technology Advisory sells no equipment.</strong> Our role is purely independent design and governance—helping your committee or building management team get the right technical setup, compare quotes fairly, and avoid costly vendor lock-in.
+          </p>
+        </div>
+        <div class="panel-footer">
+          <strong>GG Technology Advisory</strong><br />
+          Independent Design, Governance &amp; Advisory
+        </div>
+      </section>
+
+      <!-- PANEL 6: BACK COVER (Founder + Contact + Website QR Code) -->
+      <section class="panel">
+        <div>
+          <div class="section-tag">Principal Advisor</div>
+          <h2 class="panel-title">Grigori Grigoryan</h2>
+          <p class="body-copy">
+            25+ years in system design, technology governance, and infrastructure—plus hands-on experience as an active Strata Committee Chairman.
+          </p>
+          <div class="service-item">
+            <div class="service-title">Direct Contact</div>
+            <div class="service-desc">
+              <strong>Web:</strong> ggtechadvisory.com.au<br />
+              <strong>Email:</strong> grigori@ggtechadvisory.com.au<br />
+              <strong>Phone:</strong> 0431 575 139<br />
+              <strong>Location:</strong> Sydney, NSW
+            </div>
+          </div>
+
+          <div class="qr-box">
+            <!-- QR Code for https://ggtechadvisory.com.au/ -->
+            <svg width="64" height="64" viewBox="0 0 25 25" shape-rendering="crispEdges" aria-label="QR code to ggtechadvisory.com.au">
+              <rect width="25" height="25" fill="#FFFFFF" />
+              <!-- Top-left finder -->
+              <path fill="#0B1F3A" d="M1,1 h7 v7 h-7 z M2,2 v5 h5 v-5 z M3,3 h3 v3 h-3 z" />
+              <!-- Top-right finder -->
+              <path fill="#0B1F3A" d="M17,1 h7 v7 h-7 z M18,2 v5 h5 v-5 z M19,3 h3 v3 h-3 z" />
+              <!-- Bottom-left finder -->
+              <path fill="#0B1F3A" d="M1,17 h7 v7 h-7 z M2,18 v5 h5 v-5 z M3,19 h3 v3 h-3 z" />
+              <!-- Timing patterns -->
+              <path fill="#0B1F3A" d="M9,6 h1 v1 h-1 z M11,6 h1 v1 h-1 z M13,6 h1 v1 h-1 z M15,6 h1 v1 h-1 z M6,9 h1 v1 h-1 z M6,11 h1 v1 h-1 z M6,13 h1 v1 h-1 z M6,15 h1 v1 h-1 z" />
+              <!-- Data / alignment pattern blocks -->
+              <path fill="#0B1F3A" d="M9,2 h2 v2 h-2 z M12,3 h3 v1 h-3 z M10,8 h2 v2 h-2 z M13,9 h2 v1 h-2 z M9,11 h1 v3 h-1 z M11,12 h3 v2 h-3 z M15,11 h2 v2 h-2 z M18,10 h3 v2 h-3 z M22,9 h2 v3 h-2 z M10,15 h3 v1 h-3 z M14,15 h2 v2 h-2 z M17,14 h3 v2 h-3 z M21,14 h2 v3 h-2 z M9,18 h2 v2 h-2 z M12,18 h2 v3 h-2 z M15,19 h3 v2 h-3 z M19,18 h4 v2 h-4 z M10,22 h3 v2 h-3 z M15,22 h4 v2 h-4 z M21,21 h3 v3 h-3 z" />
+            </svg>
+            <div>
+              <div class="qr-label-title">Scan to Visit Website</div>
+              <div class="qr-label-url">ggtechadvisory.com.au</div>
+              <div class="qr-label-sub">Services, Health Check &amp; contact</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-footer">
+          ABN 88 188 362 270 • 100% Vendor-Independent
+        </div>
+      </section>
+
+      <!-- PANEL 1: FRONT COVER -->
+      <section class="panel panel-cover">
+        <div>
+          <div class="brand-row" style="margin-bottom: 22px;">
+            <div class="brand-badge">GG</div>
+            <div>
+              <div class="brand-name">GG Technology Advisory</div>
+              <div class="brand-sub">Design • Governance • Advisory</div>
+            </div>
+          </div>
+
+          <div class="eyebrow">Independent Building &amp; Business Tech</div>
+          <h1 class="cover-title">Upgrading Building Tech? Get the Design Right Before You Sign.</h1>
+          <p class="cover-sub">
+            Independent design, tender governance, and practical advice for Strata Committees, Building Managers, and commercial properties.
+          </p>
+        </div>
+
+        <div class="cover-pill">
+          100% Vendor-Independent • Zero Commissions • Plain-English Recommendations
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- SIDE B: INSIDE SPREAD (Panel 2 Left | Panel 3 Center | Panel 4 Right) -->
+  <div>
+    <div class="sheet-label">Side B — Inside Spread (Left: When to Call Us | Center: Core Services | Right: Smart Building Health Check)</div>
+    <div class="sheet">
+
+      <!-- PANEL 2: WHEN TO CALL US -->
+      <section class="panel">
+        <div>
+          <div class="section-tag">When to Call Us</div>
+          <h2 class="panel-title">Planning an Upgrade or Comparing Quotes?</h2>
+          <p class="body-copy">
+            Committees and building managers often face conflicting contractor pitches and technical jargon. We step in early to give clarity before money is committed:
+          </p>
+          <ul class="bullet-list">
+            <li><strong>CCTV, Intercoms &amp; Access:</strong> Designing reliable upgrades without ongoing software lock-in.</li>
+            <li><strong>Air-Con &amp; Building Controls (BMS):</strong> Reviewing maintenance, comfort, and upgrade proposals.</li>
+            <li><strong>Solar &amp; EV Charging:</strong> Planning staged rollouts around power capacity and budgets.</li>
+            <li><strong>Cyber &amp; System Resilience:</strong> Checking connected lifts, meters, cameras, and networks.</li>
+            <li><strong>Conflicting Contractor Quotes:</strong> Comparing proposals side-by-side in clear language.</li>
+          </ul>
+        </div>
+        <div class="panel-footer">
+          Practical technical governance for committees, managers &amp; boards.
+        </div>
+      </section>
+
+      <!-- PANEL 3: HOW WE HELP -->
+      <section class="panel">
+        <div>
+          <div class="section-tag">How We Help</div>
+          <h2 class="panel-title">Design, Governance &amp; Advisory</h2>
+
+          <div class="service-item">
+            <div class="service-title">System Design &amp; Specification</div>
+            <div class="service-desc">Right-sized, open-standard designs that integrate cleanly and avoid unnecessary complexity.</div>
+          </div>
+
+          <div class="service-item">
+            <div class="service-title">Tender &amp; Proposal Governance</div>
+            <div class="service-desc">Clear scope and apples-to-apples technical reviews so committees can vote with confidence.</div>
+          </div>
+
+          <div class="service-item">
+            <div class="service-title">Smart Building, Solar &amp; EV Roadmaps</div>
+            <div class="service-desc">Phased plans aligned with building infrastructure and capital works timelines.</div>
+          </div>
+
+          <div class="service-item">
+            <div class="service-title">Cyber Risk &amp; Resilience</div>
+            <div class="service-desc">Focused security reviews across building systems, networks, and cloud platforms.</div>
+          </div>
+
+          <div class="service-item">
+            <div class="service-title">Independent Tech &amp; AI Advice</div>
+            <div class="service-desc">Senior architectural guidance for office moves, system upgrades, and practical AI adoption.</div>
+          </div>
+        </div>
+
+        <div class="panel-footer">
+          No hardware sales. No kickbacks. Your interests only.
+        </div>
+      </section>
+
+      <!-- PANEL 4: FIXED-PRICE ENTRY & NEXT STEPS -->
+      <section class="panel">
+        <div>
+          <div class="section-tag">Clear Starting Point</div>
+          <h2 class="panel-title">Start With Clarity</h2>
+
+          <div class="health-card">
+            <div class="health-price">Fixed Price: $4,950 + GST</div>
+            <div class="service-title" style="font-size: 11px; margin-bottom: 4px;">Smart Building Health Check</div>
+            <div class="service-desc" style="margin-bottom: 6px;">
+              An independent baseline review of your building’s networks, CCTV/access, vendor contracts, equipment lifecycle, and cyber exposure.
+            </div>
+            <div class="service-desc">
+              <strong>Ideal for:</strong> Single residential strata/community schemes or commercial buildings.
+            </div>
+          </div>
+
+          <div class="steps-box">
+            <div class="section-tag" style="margin-bottom: 6px;">How We Work Together</div>
+            <div class="step-row">
+              <span class="step-num">1.</span>
+              <span><strong>Free 20-Min Chat:</strong> Outline your building, goals, or quotes.</span>
+            </div>
+            <div class="step-row">
+              <span class="step-num">2.</span>
+              <span><strong>Independent Review:</strong> On-site check &amp; technical assessment.</span>
+            </div>
+            <div class="step-row">
+              <span class="step-num">3.</span>
+              <span><strong>Plain-English Roadmap:</strong> Clear options, risks &amp; next steps.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-footer">
+          Scan the QR code on the back cover to visit <strong>ggtechadvisory.com.au</strong>.
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</body>
+</html>
