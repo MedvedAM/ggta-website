@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" role="img" aria-label="GG Technology Advisory logo">
+  <rect width="768" height="768" fill="#F8FAFC"/>
+  <g fill="none" stroke="#294F82" stroke-width="38" stroke-linejoin="miter">
+    <path d="M384 34L691 211v346L384 734 77 557V211Z"/>
+    <path d="M384 34L384 734M77 211L384 384l307-173M77 557l307-173 307 173" opacity="0.18"/>
+  </g>
+  <g fill="#1B3F70">
+    <path d="M178 250l107-62 82 47v242l-189-109Z"/>
+    <path d="M215 276v181l80 46V322Z" fill="#F8FAFC"/>
+    <path d="M296 321l71-41v250l-71-41Z" fill="#F8FAFC"/>
+  </g>
+  <g fill="#1B3F70">
+    <path d="M385 238l73-42 102 59v70l-72-42v-35l-103-60Z"/>
+    <path d="M385 238v246l73 42V280Z"/>
+  </g>
+  <g fill="#F8FAFC">
+    <path d="M421 281l38 22v56l-38-22Z"/>
+  </g>
+  <g fill="#294F82">
+    <circle cx="582" cy="211" r="17"/><circle cx="582" cy="335" r="17"/><circle cx="635" cy="435" r="17"/><circle cx="526" cy="532" r="17"/><circle cx="482" cy="610" r="17"/><circle cx="411" cy="637" r="17"/>
+  </g>
+  <g fill="none" stroke="#294F82" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M582 211h-42l-74 43v82l64 37v62l105 61"/>
+    <path d="M582 335l53 31v69l-33 31v66l-76 44v64"/>
+    <path d="M526 532l-44 34v44l-71 27"/>
+  </g>
+  <g fill="none" stroke="#1B3F70" stroke-width="48">
+    <path d="M402 386h157v170H402v-170Zm157 85H476"/>
+  </g>
+  <g fill="#1B3F70">
+    <path d="M202 382h158v174H202Zm38 38v98h82v-49h-49v-49Z" fill-rule="evenodd"/>
+  </g>
+</svg>
