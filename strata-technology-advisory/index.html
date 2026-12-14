@@ -13,9 +13,10 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Strata &amp; Smart Buildings | Independent Technology Advisory">
   <meta name="twitter:description" content="Independent technology advice for strata communities to assess building systems, identify risks and plan long-term investments.">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    window.tailwind = window.tailwind || {};
-    window.tailwind.config = {
+    tailwind.config = {
       theme: {
         extend: {
           colors: {
@@ -28,11 +29,11 @@
           }
         }
       }
-    };
+    }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body class="bg-lightGrey text-slate-800 font-sans antialiased flex flex-col min-h-screen">
@@ -76,9 +77,9 @@
 
   <header class="bg-navy text-white py-20 lg:py-28">
     <div class="max-w-7xl mx-auto px-6 lg:px-12">
-      <span class="inline-block px-3 py-1 bg-accentBlue/20 text-accentBlue border border-accentBlue/30 text-xs font-semibold uppercase tracking-widest rounded mb-4">Independent Strata Technology Advice</span>
+      <span class="inline-block px-3 py-1 bg-accentBlue/20 text-blue-300 border border-accentBlue/40 text-xs font-semibold uppercase tracking-widest rounded mb-4">Independent Strata Technology Advice</span>
       <h1 class="text-4xl lg:text-5xl font-extrabold tracking-tight max-w-4xl">Independent Technology Advisory for Strata &amp; Smart Buildings</h1>
-      <p class="mt-5 text-slate-300 text-lg lg:text-xl max-w-3xl font-light leading-relaxed">We help owners corporations, strata managers and building owners assess building technology, identify risks and make better long-term investment decisions.</p>
+      <p class="mt-5 text-slate-300 text-lg lg:text-xl max-w-3xl font-light leading-relaxed">We help owners corporations, strata managers and building owners assess building technology, identify risks and make better long-term capital investment decisions.</p>
       <div class="flex flex-col sm:flex-row gap-4 mt-8">
         <a href="/contact.html" class="inline-flex items-center justify-center px-6 py-3 bg-accentBlue text-white font-medium rounded hover:bg-blue-600 transition-all text-sm">Arrange an Initial Discussion <i class="fa-solid fa-arrow-right ml-2"></i></a>
         <a href="/services/smart-building-health-check/" class="inline-flex items-center justify-center px-6 py-3 border border-slate-500 text-white font-medium rounded hover:border-white transition-all text-sm">Explore the Smart Building Health Check</a>
@@ -92,18 +93,18 @@
         <div class="space-y-5">
           <span class="text-xs font-bold uppercase tracking-wider text-accentBlue">Why independent advice matters</span>
           <h2 class="text-3xl font-bold text-navy">Building technology decisions affect the whole community.</h2>
-          <p class="text-slate-700 leading-relaxed">Residential buildings depend on connected systems for security, access, communications and day-to-day operations. Decisions are often made in response to a failure, a supplier recommendation or an individual upgrade. Without a whole-of-building view, committees can struggle to judge whether a proposal meets the real need, fits existing systems or represents sensible long-term value.</p>
-          <p class="text-slate-700 leading-relaxed">Independent advice gives the owners corporation a vendor-neutral perspective: what is in place, what matters, what options are available and what to prioritise. The aim is not technology for its own sake, but informed decisions, proportionate risk management and clearer investment planning.</p>
+          <p class="text-slate-700 leading-relaxed">Residential buildings depend on connected systems for security, access, building services and day-to-day operations. Decisions are often made in response to a failure, a supplier quote or a piecemeal upgrade. Without a whole-of-building view, committees can struggle to judge whether a proposal meets the real need, integrates with existing assets or represents sensible long-term value.</p>
+          <p class="text-slate-700 leading-relaxed">Independent advice gives the owners corporation a vendor-neutral perspective: what is in place, what matters, what options are available and what to prioritise. The aim is not technology for its own sake, but informed governance, proportionate risk management and clearer capital works planning.</p>
         </div>
         <div class="bg-lightGrey rounded-xl border border-slate-200 p-8">
           <h3 class="text-xl font-bold text-navy">Common technology challenges in residential buildings</h3>
           <ul class="mt-5 space-y-3 text-sm text-slate-700">
-            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Ageing CCTV, access control or intercom systems with unclear replacement needs.</span></li>
-            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Building Wi-Fi or network connectivity that is unreliable, poorly understood or difficult to extend.</span></li>
-            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Systems that do not integrate well, rely on a single supplier or create vendor lock-in.</span></li>
-            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Proposals with unclear requirements, scope gaps, assumptions or ongoing costs.</span></li>
-            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Unclear ownership, remote access, cybersecurity or operational responsibilities.</span></li>
-            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Uncoordinated upgrades and limited visibility of equipment lifecycle or future budgets.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Ageing CCTV, access control, BMS or intercom systems with unclear replacement timelines.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Building Wi-Fi or network infrastructure that is unreliable, undocumented or difficult to extend.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Proprietary systems that do not integrate, rely on a single contractor or create vendor lock-in.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Supplier proposals with unclear specifications, scope gaps, hidden assumptions or ongoing licensing costs.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Unclear asset ownership, remote vendor access, cybersecurity exposure or operational responsibilities.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-accentBlue mt-1"></i><span>Reactive upgrades and limited visibility for the 10-year capital works fund.</span></li>
           </ul>
         </div>
       </div>
@@ -114,12 +115,21 @@
         <div class="max-w-3xl mb-10 space-y-3">
           <span class="text-xs font-bold uppercase tracking-wider text-accentBlue">A practical starting point</span>
           <h2 class="text-3xl font-bold text-navy">What the Smart Building Health Check includes</h2>
-          <p class="text-slate-600 leading-relaxed">A structured, independent baseline review of building technology, its risks and the decisions ahead. The scope is confirmed to suit the building and the committee’s priorities.</p>
+          <p class="text-slate-600 leading-relaxed">A structured, independent baseline review of building technology, its risks and the decisions ahead. Fixed-scope engagements start from <strong class="text-navy">$4,950 + GST</strong>, tailored to building size and committee priorities.</p>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          <div class="p-5 bg-white rounded-lg border border-slate-200"><h3 class="font-semibold text-navy">Core building systems</h3><p class="mt-2 text-sm text-slate-600">Connectivity, Wi-Fi and network resilience; CCTV; access control; and intercoms.</p></div>
-          <div class="p-5 bg-white rounded-lg border border-slate-200"><h3 class="font-semibold text-navy">Technology risk</h3><p class="mt-2 text-sm text-slate-600">OT/IT segmentation, cybersecurity observations, operational resilience and vendor dependencies.</p></div>
-          <div class="p-5 bg-white rounded-lg border border-slate-200"><h3 class="font-semibold text-navy">Lifecycle and investment</h3><p class="mt-2 text-sm text-slate-600">Lifecycle exposure, energy and sustainability technology, priorities and indicative budget guidance.</p></div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="p-6 bg-white rounded-lg border border-slate-200 shadow-sm">
+            <h3 class="font-semibold text-navy">Core building systems</h3>
+            <p class="mt-2 text-sm text-slate-600">Connectivity, Wi-Fi and network resilience; CCTV; access control; intercoms; and Building Management Systems (BMS).</p>
+          </div>
+          <div class="p-6 bg-white rounded-lg border border-slate-200 shadow-sm">
+            <h3 class="font-semibold text-navy">Technology &amp; cyber risk</h3>
+            <p class="mt-2 text-sm text-slate-600">OT/IT network segmentation, remote access controls, cybersecurity posture, single points of failure and vendor lock-in.</p>
+          </div>
+          <div class="p-6 bg-white rounded-lg border border-slate-200 shadow-sm">
+            <h3 class="font-semibold text-navy">Lifecycle &amp; capital planning</h3>
+            <p class="mt-2 text-sm text-slate-600">End-of-life exposure, solar and EV infrastructure readiness, staged priorities and indicative budget guidance.</p>
+          </div>
         </div>
         <div class="mt-8">
           <a href="/services/smart-building-health-check/" class="inline-flex items-center px-5 py-3 bg-navy text-white font-medium rounded hover:bg-navy/90 transition-all text-sm">See the Health Check scope and deliverables <i class="fa-solid fa-arrow-right ml-2"></i></a>
@@ -142,11 +152,11 @@
           <span class="text-xs font-bold uppercase tracking-wider text-accentBlue">How the engagement works</span>
           <ol class="mt-5 space-y-5 text-sm text-slate-700">
             <li class="flex gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-accentBlue/10 text-accentBlue font-bold flex items-center justify-center">1</span><span><strong>Initial discussion:</strong> Share the building context, current concerns and the decisions the committee needs to make.</span></li>
-            <li class="flex gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-accentBlue/10 text-accentBlue font-bold flex items-center justify-center">2</span><span><strong>Agree the scope:</strong> Confirm priorities, available information, stakeholders, deliverables, timing and fees in writing.</span></li>
-            <li class="flex gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-accentBlue/10 text-accentBlue font-bold flex items-center justify-center">3</span><span><strong>Review and assess:</strong> Examine relevant system information and proposals, consult with agreed stakeholders, and assess the agreed technology scope.</span></li>
-            <li class="flex gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-accentBlue/10 text-accentBlue font-bold flex items-center justify-center">4</span><span><strong>Present findings:</strong> Provide practical recommendations and discuss priorities and next steps with the committee.</span></li>
+            <li class="flex gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-accentBlue/10 text-accentBlue font-bold flex items-center justify-center">2</span><span><strong>Agree the scope:</strong> Confirm priorities, available documentation, stakeholders, deliverables, timing and fixed fees in writing.</span></li>
+            <li class="flex gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-accentBlue/10 text-accentBlue font-bold flex items-center justify-center">3</span><span><strong>Review and assess:</strong> Inspect relevant system architecture and supplier proposals, consult with building staff, and assess the agreed scope.</span></li>
+            <li class="flex gap-4"><span class="flex-shrink-0 w-8 h-8 rounded-full bg-accentBlue/10 text-accentBlue font-bold flex items-center justify-center">4</span><span><strong>Present findings:</strong> Deliver a clear, plain-English report and walk the committee through priorities and next steps.</span></li>
           </ol>
-          <p class="mt-5 text-xs text-slate-500">A typical Smart Building Health Check takes 2–6 weeks, depending on asset scope and complexity.</p>
+          <p class="mt-5 text-xs text-slate-500">A typical Smart Building Health Check takes 2–6 weeks, depending on asset scope and site complexity.</p>
         </div>
       </div>
     </section>
@@ -157,29 +167,29 @@
           <span class="text-xs font-bold uppercase tracking-wider text-blue-300">What the committee receives</span>
           <h2 class="mt-3 text-3xl font-bold">A practical, committee-ready basis for action.</h2>
           <ul class="mt-6 space-y-3 text-slate-200">
-            <li class="flex gap-3"><i class="fa-solid fa-check text-blue-300 mt-1"></i><span><strong>Executive summary</strong> of key findings and implications.</span></li>
+            <li class="flex gap-3"><i class="fa-solid fa-check text-blue-300 mt-1"></i><span><strong>Executive summary</strong> of key findings and implications for owners.</span></li>
             <li class="flex gap-3"><i class="fa-solid fa-check text-blue-300 mt-1"></i><span><strong>Ranked risk register</strong> covering operational, security, commercial and lifecycle exposure.</span></li>
             <li class="flex gap-3"><i class="fa-solid fa-check text-blue-300 mt-1"></i><span><strong>Maturity assessment</strong> of current capability, resilience and technology governance.</span></li>
             <li class="flex gap-3"><i class="fa-solid fa-check text-blue-300 mt-1"></i><span><strong>Prioritised roadmap</strong> with staged recommendations aligned to cost, urgency and value.</span></li>
-            <li class="flex gap-3"><i class="fa-solid fa-check text-blue-300 mt-1"></i><span><strong>Budget guidance</strong> with indicative cost ranges and investment pathways.</span></li>
+            <li class="flex gap-3"><i class="fa-solid fa-check text-blue-300 mt-1"></i><span><strong>Budget guidance</strong> with indicative cost ranges to support capital works planning.</span></li>
           </ul>
         </div>
         <div class="space-y-5">
           <span class="text-xs font-bold uppercase tracking-wider text-blue-300">Enterprise expertise, applied to strata</span>
-          <h2 class="text-3xl font-bold">Whole-of-building thinking, grounded in residential property.</h2>
-          <p class="text-slate-300 leading-relaxed">Founder and Principal Advisor Grigori Grigoryan brings 25+ years of enterprise architecture experience and serves as an active Strata Committee Chairman. Enterprise-level methods are translated into practical outcomes for residential stakeholders.</p>
+          <h2 class="mt-3 text-3xl font-bold">Whole-of-building thinking, grounded in residential property.</h2>
+          <p class="text-slate-300 leading-relaxed">Founder and Principal Advisor Grigori Grigoryan brings 25+ years of enterprise architecture experience and serves as an active Strata Committee Chairman—translating enterprise-grade engineering and governance into practical outcomes for owners.</p>
           <div class="flex flex-wrap gap-2 text-xs">
-            <span class="px-3 py-1.5 rounded-full bg-white/10">25+ years enterprise architecture</span>
-            <span class="px-3 py-1.5 rounded-full bg-white/10">TOGAF 9.2</span>
-            <span class="px-3 py-1.5 rounded-full bg-white/10">Microsoft Cloud Architect certifications</span>
+            <span class="px-3 py-1.5 rounded-full bg-white/10 text-slate-100">25+ years enterprise architecture</span>
+            <span class="px-3 py-1.5 rounded-full bg-white/10 text-slate-100">Active Strata Chairman</span>
+            <span class="px-3 py-1.5 rounded-full bg-white/10 text-slate-100">TOGAF 9.2 Certified</span>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-            <div class="p-4 rounded-lg bg-white/10"><strong>Enterprise architecture</strong><span class="block mt-1 text-slate-300">Whole-of-building technology architecture</span></div>
-            <div class="p-4 rounded-lg bg-white/10"><strong>Network design</strong><span class="block mt-1 text-slate-300">Building connectivity and resilience</span></div>
-            <div class="p-4 rounded-lg bg-white/10"><strong>Cybersecurity</strong><span class="block mt-1 text-slate-300">Protection of connected building systems</span></div>
-            <div class="p-4 rounded-lg bg-white/10"><strong>Architecture assurance</strong><span class="block mt-1 text-slate-300">Independent review of vendor proposals</span></div>
-            <div class="p-4 rounded-lg bg-white/10"><strong>Technology governance</strong><span class="block mt-1 text-slate-300">Clearer decisions and accountability</span></div>
-            <div class="p-4 rounded-lg bg-white/10"><strong>Lifecycle management</strong><span class="block mt-1 text-slate-300">Long-term technology investment planning</span></div>
+            <div class="p-4 rounded-lg bg-white/10"><strong class="text-white">Enterprise architecture</strong><span class="block mt-1 text-slate-300">Whole-of-building technology strategy</span></div>
+            <div class="p-4 rounded-lg bg-white/10"><strong class="text-white">Network design</strong><span class="block mt-1 text-slate-300">Building connectivity and resilience</span></div>
+            <div class="p-4 rounded-lg bg-white/10"><strong class="text-white">Cybersecurity</strong><span class="block mt-1 text-slate-300">Protection of connected building systems</span></div>
+            <div class="p-4 rounded-lg bg-white/10"><strong class="text-white">Architecture assurance</strong><span class="block mt-1 text-slate-300">Independent review of vendor proposals</span></div>
+            <div class="p-4 rounded-lg bg-white/10"><strong class="text-white">Technology governance</strong><span class="block mt-1 text-slate-300">Clearer decisions and accountability</span></div>
+            <div class="p-4 rounded-lg bg-white/10"><strong class="text-white">Lifecycle management</strong><span class="block mt-1 text-slate-300">Long-term technology investment planning</span></div>
           </div>
           <a href="/about.html#founder" class="inline-flex items-center text-sm font-semibold text-blue-300 hover:text-white">More about the founder <i class="fa-solid fa-arrow-right ml-2"></i></a>
         </div>
@@ -190,13 +200,13 @@
       <div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div class="space-y-4">
           <span class="text-xs font-bold uppercase tracking-wider text-accentBlue">Independent by design</span>
-          <h2 class="text-3xl font-bold text-navy">Advice focused on the building’s interests.</h2>
-          <p class="text-slate-700 leading-relaxed">GG Technology Advisory is independent of hardware and software vendors. Recommendations are based on the agreed scope and the community’s requirements, not a supplier’s sales target.</p>
-          <p class="text-slate-700 leading-relaxed">Engagement terms set out scope, responsibilities, deliverables and exclusions, with any relevant conflicts disclosed. Case studies, testimonials and client references are shared only where genuine and authorised.</p>
+          <h2 class="text-3xl font-bold text-navy">Advice focused solely on the building’s interests.</h2>
+          <p class="text-slate-700 leading-relaxed">GG Technology Advisory does not sell hardware, software or installation contracts, and accepts no vendor commissions or referral fees. Every recommendation is driven by the agreed scope and your community’s long-term interests.</p>
+          <p class="text-slate-700 leading-relaxed">Written engagement terms set out scope, deliverables, fixed fees and governance standards upfront, ensuring complete transparency for the committee and owners corporation.</p>
         </div>
-        <div class="bg-white p-8 rounded-xl border border-slate-200">
+        <div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm">
           <h3 class="text-xl font-bold text-navy">Arrange an initial discussion</h3>
-          <p class="mt-3 text-slate-600 leading-relaxed">Start with a short conversation about your building, the technology issue or decision in front of the committee, and whether an independent review is the right next step.</p>
+          <p class="mt-3 text-slate-600 leading-relaxed">Start with a short conversation about your building, the technology issue or tender in front of the committee, and whether an independent review is the right next step.</p>
           <a href="/contact.html" class="mt-6 inline-flex items-center px-6 py-3 bg-navy text-white font-medium rounded hover:bg-navy/90 transition-all text-sm">Arrange an Initial Discussion <i class="fa-solid fa-arrow-right ml-2"></i></a>
           <p class="mt-4 text-sm text-slate-500">Prefer email? <a href="mailto:grigori@ggtechadvisory.com.au" class="text-accentBlue hover:underline">grigori@ggtechadvisory.com.au</a></p>
         </div>
@@ -205,8 +215,8 @@
   </main>
 
   <footer class="bg-navy text-slate-400 py-10 mt-auto border-t border-slate-800">
-    <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
-      <p>&copy; GG Technology Advisory. All Rights Reserved.</p>
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400">
+      <p>&copy; 2026 GG Technology Advisory. All Rights Reserved.</p>
       <p class="mt-3 sm:mt-0">Independent Technology Advisory for Strata &amp; Smart Buildings</p>
     </div>
   </footer>
